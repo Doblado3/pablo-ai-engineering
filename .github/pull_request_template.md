@@ -1,31 +1,33 @@
-<!-- Title: brief description of the change -->
-
-**Size and review order:** Which parts and how many files does this PR touch? What order is recommended for review?
+<!-- Title: type(scope): subject. Name a real symbol when one carries the change. -->
+<!-- One-minute briefing: under 40 lines, small and logically related changes. Drop empty sections. Use GLOSSARY.md terms. -->
 
 ## Summary
 
-What changed and why? Explain any significant design decisions.
+<!-- Why, then the smallest visual that shows the key point: pseudocode, call tree, file tree, Mermaid, or a diff-sketch. -->
 
-**Related issue or spec:** Link if applicable.
+**Related issue or spec:** <!-- link -->
 
-**Intentionally out of scope:** What was left out and why?
+**Out of scope:** <!-- what was left out; link the follow-up PR or issue -->
 
 ## Evidence
 
-- **Before:** Previous behavior or state.
-- **After:** Current behavior or state.
-- **Validation:** Commands run and their results (for example, `npm test`, `npm run typecheck`, `npm run build`). Note anything not verified.
-- **How to test:** Steps and expected results, including Windows startup or configuration checks where relevant.
+- **Before:** <!-- failing test, output, or screenshot -->
+  **After:** <!-- passing test, output, or screenshot -->
+- **Validation:** <!-- exact commands and results; note anything not verified -->
+- **How to test:** <!-- steps and expected results, including Windows checks when relevant -->
 
-## Merge risk
+## Merge Danger
 
-**Reversibility:** Can the change be reverted safely? Note any database migrations, data loss, or other effects a code revert would not undo.
+**Door:** <!-- one-way or two-way. Migrations, data loss and deletions are one-way -->
 
-**Blast radius:** Low, medium, or high; what is affected if something goes wrong?
+**Blast Radius:** <!-- one word: low, medium or high; then what breaks if it goes wrong -->
 
-**Project-specific impact:** When relevant, describe effects on privacy, data retention, usage accounting, and existing installations or migrations. Otherwise, state that they do not apply.
+**Project impact:** <!-- privacy, retention, accounting, existing installations; otherwise "n/a" -->
+
+## Tradeoffs
+
+<!-- Only rejected alternatives a reviewer would otherwise ask about. -->
 
 ## Review notes
 
-- Generated or mechanical files reviewers can skip.
-- Known debt or follow-up work.
+<!-- Review order for the files, mechanical files to skip, known debt. -->
